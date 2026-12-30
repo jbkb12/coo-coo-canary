@@ -3,7 +3,7 @@
 A cozy little restaurant game run by a yellow canary chef. All art, music and birdsong are original.
 
 ## Play
-Open the site in Safari on an iPhone, tap **Share**, then **Add to Home Screen**. Play from that icon, because Safari and the Home Screen app keep separate saves.
+Open the site in Safari on an iPhone, tap **Share**, then **Add to Home Screen**. On Android, open it in Chrome, tap **⋮**, then **Add to Home screen**. Play from that icon, because Safari and the Home Screen app keep separate saves.
 
 ## Releasing an update
 1. Replace the files in this repo with the new build.

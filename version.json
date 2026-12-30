@@ -1,9 +1,12 @@
 {
- "v": 2,
+ "v": 3,
  "notes": [
-  "Placing decor: one tap places one thing, with Add another and Undo",
-  "Press and hold anything to pick it up and drag it somewhere new",
-  "Birds are much softer, and they sleep at night",
-  "Holiday dishes make smaller batches, and feathers cost more for big pots"
+  "Your Lion leaves you little notes. Tap the envelope!",
+  "The chef and helpers stay busy: serving, wiping tables, watering plants and saying hi",
+  "Food and shop items always stay in the same spot, and you can put the fastest dishes on top",
+  "Dishes now say how many guests they feed and how many coins they earn",
+  "Storage has its own button, and Shuffle room is gone",
+  "Guests don't walk through tables anymore",
+  "Quieter music that pauses when you leave, plus a tiny weather badge"
  ]
 }

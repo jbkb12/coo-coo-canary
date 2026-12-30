@@ -1,6 +1,9 @@
 {
- "v": 1,
+ "v": 2,
  "notes": [
-  "First release"
+  "Placing decor: one tap places one thing, with Add another and Undo",
+  "Press and hold anything to pick it up and drag it somewhere new",
+  "Birds are much softer, and they sleep at night",
+  "Holiday dishes make smaller batches, and feathers cost more for big pots"
  ]
 }

@@ -1,8 +1,6 @@
 {
- "v": 14,
+ "v": 15,
  "notes": [
-  "Fixed the chef screen, where everything was piled on top of itself",
-  "Your level now has its own stamp, so it no longer looks like an alert",
-  "Christmas trees and every other plant now count for Own 3 plants"
+  "Private notes now need their own private code"
  ]
 }

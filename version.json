@@ -1,6 +1,10 @@
 {
- "v": 15,
+ "v": 16,
  "notes": [
-  "Private notes now need their own private code"
+  "Guests eat slowly and stay a while, so your food lasts much longer",
+  "400 to 500 plates can now last the whole night",
+  "Every plate pays more, so you level up just as fast",
+  "Tap a counter to see how long your food will last",
+  "Tap the construction sign outside to make your room bigger"
  ]
 }
